@@ -1,0 +1,28 @@
+# Python Fundamentals
+
+## Overview
+This folder introduces core Python syntax and basic programming concepts.
+
+## Topics Covered
+- Variables
+- Built-in data types
+- Displaying output with `print()`
+- Type conversion and type casting
+
+## Programs in This Folder
+- `datatypes.py`
+- `print.py`
+- `typecasting.py`
+- `variables.py`
+
+## How to Run
+Run a program from this folder using Python:
+
+```bash
+python "program_name.py"
+```
+
+Replace `program_name.py` with the name of the file you want to execute. If a program expects input or a supporting file, follow the prompts and keep the required file in the expected working directory.
+
+## Learning Note
+These examples are part of a Python learning and practice collection. Review the source code and experiment with the examples to understand the topic.
